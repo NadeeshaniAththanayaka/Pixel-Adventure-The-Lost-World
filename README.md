@@ -65,10 +65,19 @@ Game progress, unlocked worlds, high scores and settings are stored in:
 
 Using JDK 11 or newer:
 
+**Step 1 – Compile the Java source code**
+
 ```bash
 javac --release 11 -d out src/main/java/game/PixelAdventure.java
+```
+
+**Step 2 – Create the executable JAR file**
+
+```bash
 jar cfe PixelAdventure.jar game.PixelAdventure -C out .
 ```
+
+After building, run `PixelAdventure.jar` using Java 11 or newer.
 
 ## 👩‍💻 Developer
 
