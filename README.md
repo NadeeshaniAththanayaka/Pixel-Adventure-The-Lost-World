@@ -14,4 +14,4 @@ Pixel Adventure - The Lost World is a 2D adventure game.
 - Interactive Environment
 - 
 ## 🎮 Gameplay Demo
-[Watch Gameplay Video](./Pixel Adventure - The Lost World.mp4)
+[Watch Gameplay Video](./Pixel%20Adventure%20-%20The%20Lost%20World.mp4)
